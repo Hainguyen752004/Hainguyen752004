@@ -1,119 +1,47 @@
-# Nguyen Chi Hai
+<img src="assets/header.svg" width="100%" alt="Nguyen Chi Hai, AI Engineer and Researcher. Computer vision, NLP and fullstack C# .NET. Ho Chi Minh City. 2 years industry experience, 5 papers at conferences, reviewer for the RIVF 2026 conference." />
 
-## AI Engineer | AI Researcher
+## About me
 
-## 👋 About Me
+I am an **AI Engineer** with **2 years of industry experience**, based in Ho Chi Minh City. I take computer vision and language models from an idea to software that people use at work, and I build the backend and the web app around them with Python and C# .NET.
 
-Hello! I am **Chi Hai**, a third-year **Information Technology** student, majoring in **Artificial Intelligence**. Currently, I am focused on developing my **technical skills** and gaining practical experience through various **projects** and **internships**.  
-My **short-term goal** for the next year is to enhance my **programming skills** and get involved in real-world projects to strengthen my knowledge. In the next 5 years, my **long-term goal** is to become an **AI expert** capable of creating intelligent solutions that solve real-world problems in areas such as **image recognition**, **machine learning**, and **artificial intelligence**. I hope to contribute to **innovation** in technology and address significant societal challenges through **AI-driven products** and projects.  
-I am always looking for opportunities to **learn** and **grow**, and I am eager to bring my **passion**, **adaptability**, and **creativity** to organizations that are leading the way in AI.
+I also do research at the **FCCS** lab, with **5 papers at conferences**, and I served as a **reviewer for the RIVF 2026 conference**.
 
-## 🔬 Research Interests
+**Research interests:** Computer Vision · Deep Learning · Natural Language Processing · Machine Learning · Data Science
 
-- Artificial Intelligence
-- Machine Learning
-- Computer Vision
-- Natural Language Processing
-- Deep Learning
-- Data Science
+## Featured projects
 
-## 💻 GitHub Stats
+<p>
+  <a href="https://github.com/Hainguyen752004/-Traffic-Violation-Detection-System-"><img src="assets/project-traffic.svg" width="49%" alt="Traffic violation detection: red lights, wrong-way driving and restricted zones, across many cameras." /></a>
+  <a href="https://github.com/Hainguyen752004/Real-time-license-plate-recognition-using-YOLO"><img src="assets/project-plate.svg" width="49%" alt="License plate recognition: finds plates in live video, then reads the characters in real time." /></a>
+  <a href="https://github.com/Hainguyen752004/SIGN-LANGUAGE-RECOGNITION-PROJECT"><img src="assets/project-sign.svg" width="49%" alt="Sign language recognition: reads A to Z hand signs from a camera and smooths them into words." /></a>
+  <a href="https://github.com/Hainguyen752004/bimatnho"><img src="assets/project-zalo.svg" width="49%" alt="Zalo AI bridge: connects any chatbot to a Zalo group, with separate memory for each person." /></a>
+  <a href="https://github.com/Hainguyen752004/GenAI"><img src="assets/project-genai.svg" width="49%" alt="Fine-tuning DeepSeek-R1: a 1.5B distilled model trained on Vietnamese philosophy questions." /></a>
+  <a href="https://github.com/Hainguyen752004/YOLO-Computer-Vision-for-Vehicle-Counting-Classification-Problem"><img src="assets/project-count.svg" width="49%" alt="Vehicle counting: counts vehicles in traffic video and sorts them by type." /></a>
+</p>
 
-<table>
-  <tr>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=Hainguyen752004&show_icons=true&theme=radical" alt="GitHub Stats" />
-    </td>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hainguyen752004&layout=compact&theme=radical" alt="Top Languages" />
-    </td>
-    <td>
-      <img src="https://streak-stats.demolab.com?user=Hainguyen752004&theme=radical&hide_border=true" alt="GitHub Streak" />
-    </td>
-  </tr>
-</table>
+## Tools and frameworks
 
-![Profile Views](https://komarev.com/ghpvc/?username=Hainguyen752004&label=Profile%20views&color=0e75b6&style=flat)
+<img src="assets/skills.svg" width="100%" alt="Languages: Python, C#, C, JavaScript, SQL. AI and machine learning: PyTorch, TensorFlow, scikit-learn, NumPy, Pandas, Hugging Face. Computer vision and OCR: YOLO, OpenCV, PaddleOCR, EasyOCR, BoT-SORT. Backend and data: .NET, FastAPI, PostgreSQL, Apache Spark. Tools: Git, Linux, Streamlit, Gradio, Kaggle, LaTeX." />
 
-## 💬 Most Used Languages
+## Competitions and awards
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Hainguyen752004&layout=compact&theme=radical)
+| Year | Competition | Role and work |
+|---|---|---|
+| 2025 | **Vietnam AI Olympiad (OLP AI)**, national round | **Honorable Mention** (Giải Khuyến khích quốc gia) |
+| 2025 | **Vietnam AI Olympiad (OLP AI)**, Southern regional round | **Third Prize** (Giải Ba vòng loại miền Nam) |
+| 2025 | **CV Challenge**, Van Lang University and TopCV | **Third Prize** |
+| 2025 | **IoT Challenge**, FPT Software | Leader, backend AI. Smart shopping system that predicts user behavior |
+| 2025 | **AI Challenge**, MathWorks | Classifying object behavior for safer autonomous vehicles |
+| 2024 – 2025 | **VietFuture**, VINASA | Leader, backend AI and presentation. Automatic checkout when a shopper leaves the store, using computer vision |
+| 2023 | [**Ra Khoi**](https://www.facebook.com/profile.php?id=100092493644972), Van Lang University | **Semi-finalist**. Backend AI and UR5 robot integration for a 3D role-play game |
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=Hainguyen752004)](https://github.com/ryo-ma/github-profile-trophy)
+## GitHub activity
 
-## 🧠 Tools & Frameworks
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Hainguyen752004&show_icons=true&hide_border=true&hide_rank=true&bg_color=0C265C&title_color=96D8F0&text_color=FFFFFF&icon_color=FFCE40" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hainguyen752004&layout=compact&hide_border=true&bg_color=0C265C&title_color=96D8F0&text_color=FFFFFF" alt="Most used languages" />
+</p>
 
-###  Programming Languages
-<div align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C-Basic-blue?style=for-the-badge&logo=c&logoColor=white"/>
-</div>
+## Contact
 
-###  AI & Machine Learning
-<div align="center">
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Sklearn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-</div>
-
-###  Computer Vision & OCR
-<div align="center">
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OCR-EasyOCR-ff69b4?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/OCR-PaddleOCR-blue?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/YOLOv8-00FFFF?style=for-the-badge&logo=github&logoColor=black"/>
-  <img src="https://img.shields.io/badge/YOLOv11-008B8B?style=for-the-badge&logo=github&logoColor=black"/>
-</div>
-
-###  NLP & Data
-<div align="center">
-  <img src="https://img.shields.io/badge/HuggingFace-FFD21F?style=for-the-badge&logo=huggingface&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/>
-</div>
-
-###  Tools & Platforms
-<div align="center">
-  <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Gradio-FFB6C1?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white"/>
-</div>
-
-## 🏆 Competitions & Awards
-
-- **Third Prize** – **CV Challenge** organized by **Van Lang University and TopCV**  
-  *Mar 2025 – Apr 2025*
-
-- **IoT Challenge** – Organized by **FPT Software**  
-  *Apr 2025 – Present*  
-  - **Role**: Leader - Backend AI  
-  - Built a system for **Smart Shopping Optimization**  
-  - Predicting **user behavior** to enhance the shopping experience.
-
-- **AI Challenge** – Organized by **MathWorks**  
-  **Classify Object Behavior to Enhance the Safety of Autonomous Vehicles**  
-  *Apr 2025 – Present*  
-  - Official Competition Page
-
-- **VietFuture Competition (2024)** – by **VINASA**  
-  *Nov 2024 – Feb 2025*  
-  - **Role**: Leader – Backend AI and Presentation  
-  - Built an **automatic checkout system** using **AI** and **computer vision**.  
-  - The system was triggered when users left the store.  
-  - GitHub Repository: [Link to project](https://github.com/Hainguyen752004/competition-vietfuture)
-
-- **Reached the Semi-finals** – **Ra Khoi 2023** organized by **Van Lang University**  
-  *May 2023 – Jun 2023*  
-  - **Role**: Backend AI development and **UR5 robot integration**  
-  - Designed a game that allowed players to role-play students experiencing school events in **3D**.  
-  - Page on Facebook: [Ra Khoi 2023](https://www.facebook.com/profile.php?id=100092493644972)
- 
-  ## 📫 Connect with Me
-  **Email** hainguyen18424@gmail.com
-
-
+[Email](mailto:hainguyen18424@gmail.com) · [LinkedIn](https://www.linkedin.com/in/hai-nguyen-2004ab329) · [Medium](https://medium.com/@hainguyen18424)
