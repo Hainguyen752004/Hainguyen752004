@@ -1,8 +1,8 @@
-<img src="assets/header.svg" width="100%" alt="Nguyen Chi Hai, AI Engineer and Researcher. Computer vision, NLP and fullstack C# .NET. Ho Chi Minh City. 2 years industry experience, 5 papers at conferences, reviewer for the RIVF 2026 conference." />
+<img src="assets/header.svg" width="100%" alt="Nguyen Chi Hai, AI Engineer and Researcher. Computer vision, NLP and fullstack C# .NET. Ho Chi Minh City. 2 years in AI, 1 year in C# .NET, 5 papers at conferences, reviewer for the RIVF 2026 conference." />
 
 ## About me
 
-I am an **AI Engineer** with **2 years of industry experience**, based in Ho Chi Minh City. I take computer vision and language models from an idea to software that people use at work, and I build the backend and the web app around them with Python and C# .NET.
+I am an **AI Engineer** with **2 years of industry experience in AI** and **1 year with C# .NET**, based in Ho Chi Minh City. I take computer vision and language models from an idea to software that people use at work, and I build the backend and the web app around them with Python and C# .NET.
 
 I also do research at the **FCCS** lab, with **5 papers at conferences**, and I served as a **reviewer for the RIVF 2026 conference**.
 
